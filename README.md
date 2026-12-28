@@ -2,6 +2,15 @@
 
 Wear OS watch face (Watch Face Format v2). There is no Java or Kotlin, and it is not a Gradle project.
 
+## Screenshots
+Preview renders with sample data from `render.py`, not photos of a watch.
+
+| Ocean theme | Aurora theme |
+|:---:|:---:|
+| <img src="docs/screenshots/ocean.png" width="360" alt="Ocean theme"> | <img src="docs/screenshots/aurora.png" width="360" alt="Aurora theme"> |
+| **Dim: all data** | **Dim: big clock** |
+| <img src="docs/screenshots/dim_all.png" width="360" alt="Dim screen with all data"> | <img src="docs/screenshots/dim_clock.png" width="360" alt="Dim screen with big clock"> |
+
 ## Edit here
 `gen.py` is the source. It writes `res/raw/watchface.xml` and `res/values/strings.xml`, so don't edit those two by hand.
 
