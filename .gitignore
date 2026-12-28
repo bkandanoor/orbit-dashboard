@@ -1,0 +1,9 @@
+build/
+out/
+store/work/
+watchface/
+__pycache__/
+*.jks
+.DS_Store
+*.idsig
+.keypass
