@@ -1,6 +1,10 @@
+# RULES 
+When updating an existing feature from SPEC.md, modify only the code required for the changed requirements; never refactor or regenerate unrelated files
+Never regenerate, reformat, or refactor existing files unrelated to the requested spec delta.
+
 # Orbit Dashboard: watch face specification
 
-Describes version **2.15** (version code 26) as built. Edit this file to request changes, and use section 12 to list them.
+Describes version **2.16** (version code 27) as built. Edit this file to request changes, and use section 12 to list them.
 
 ## 1. Product
 | Item | Value |
@@ -85,7 +89,7 @@ For slots 3, 4 and 5 the default is the app chosen in Settings. Choosing a compl
 | Right side button | Home, Phone, Messages, Alarm, Settings |
 | Bottom left app, Bottom middle app, Bottom right app | Record, Spotify, Battery, WhatsApp, Messages, Phone, Alarm, Calendar, Maps, Home, Settings |
 | World clock city | Chennai, Dubai, Singapore, Tokyo, UTC |
-| Sunrise/sunset location | Auto (watch location), then 49 cities in the US, Canada, India and London |
+| Sunrise/sunset location | Auto (watch location), then 50 cities in the US, Canada, India, Singapore and London |
 
 ## 8. Themes (main / accent)
 | Theme | Main | Accent |
@@ -134,4 +138,5 @@ Acceptance on the watch:
 | 1 | Dim screen (9) | Big clock tested the raw heart rate | Test the rounded value, like the main screen. Done in 2.15, not yet verified on a watch | |
 | 2 | Slots and settings (6, 7) | Side and bottom buttons had the same names in Customize | "Left side button", "Bottom left button" and so on. Done in 2.15, not yet verified on a watch | |
 | 3 | Side rings (5) | Untitled data was labeled "STRESS", goal data got stress levels, and the setting's options read Hide / Show | Level word only, ranged data only, and Off / On. Done in 2.15, not yet verified on a watch | |
-| 4 | | | | |
+| 4 | Sunrise/sunset location (7) | 49 cities, without Singapore | Add Singapore. Done in 2.16, not yet verified on a watch | |
+| 5 | | | | |

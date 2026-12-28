@@ -238,7 +238,7 @@ richmond,Richmond,37.54,-77.44,RIC;charlotte,Charlotte,35.23,-80.84,CLT;raleigh,
 orlando,Orlando,28.54,-81.38,ORL;tampa,Tampa,27.95,-82.46,TPA;detroit,Detroit,42.33,-83.05,DET;columbus,Columbus,39.96,-83.00,CMH;indianapolis,Indianapolis,39.77,-86.16,IND;
 milwaukee,Milwaukee,43.04,-87.91,MKE;minneapolis,Minneapolis,44.98,-93.27,MSP;stlouis,St Louis,38.63,-90.20,STL;kansascity,Kansas City,39.10,-94.58,KC;oklahomacity,Oklahoma City,35.47,-97.52,OKC;
 neworleans,New Orleans,29.95,-90.07,NOLA;saltlake,Salt Lake City,40.76,-111.89,SLC;lasvegas,Las Vegas,36.17,-115.14,LAS;sandiego,San Diego,32.72,-117.16,SD;sanfrancisco,San Francisco,37.77,-122.42,SF;
-sanjose,San Jose,37.34,-121.89,SJC;portland,Portland,45.52,-122.68,PDX;toronto,Toronto,43.65,-79.38,TOR;bengaluru,Bengaluru,12.97,77.59,BLR;hyderabad,Hyderabad,17.39,78.49,HYD;mumbai,Mumbai,19.08,72.88,BOM;delhi,Delhi,28.61,77.21,DEL"""
+sanjose,San Jose,37.34,-121.89,SJC;portland,Portland,45.52,-122.68,PDX;toronto,Toronto,43.65,-79.38,TOR;bengaluru,Bengaluru,12.97,77.59,BLR;hyderabad,Hyderabad,17.39,78.49,HYD;mumbai,Mumbai,19.08,72.88,BOM;delhi,Delhi,28.61,77.21,DEL;singapore,Singapore,1.35,103.82,SIN"""
 CODES=dict(zip([p[0] for p in PLACES],["CHI","DAL","HOU","AUS","ATL","NYC","DEN","PHX","LA","SEA","CHE","LON"]))
 for _c in MORE.replace("\n","").split(";"):
     _i,_nm,_la,_lo,_cd=_c.split(","); PLACES.append((_i,_nm,float(_la),float(_lo))); CODES[_i]=_cd
